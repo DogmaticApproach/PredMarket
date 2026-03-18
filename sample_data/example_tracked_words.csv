@@ -1,0 +1,9 @@
+word,word_type,match_plural,match_possessive,synonyms
+tariff,medium,true,false,"duty,trade barrier"
+inflation,broad,true,false,""
+recession,medium,true,false,"downturn,contraction"
+quantitative easing,niche,false,false,"QE,asset purchases"
+pivot,niche,true,false,""
+transitory,niche,false,false,""
+cut,medium,true,false,"rate cut,reduction"
+pause,medium,true,false,""

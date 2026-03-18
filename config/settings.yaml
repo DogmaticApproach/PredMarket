@@ -1,0 +1,39 @@
+# ──────────────────────────────────────────────
+# PredMarket – global configuration
+# Edit these values to tune parser and ranker
+# behavior without touching source code.
+# ──────────────────────────────────────────────
+
+parser:
+  # Characters to show before/after each match for context windows
+  context_chars: 120
+
+  # When true, "tariff" also matches "tariffs" (but NOT "tariffed", "tariffing")
+  # Individual words can override this in tracked_words.csv
+  default_match_plural: true
+
+  # When true, "tariff" also matches "tariff's"
+  default_match_possessive: false
+
+  # Encoding to try when reading transcript files
+  file_encoding: "utf-8"
+
+  # If true, emit one output row per individual match occurrence.
+  # If false, emit one row per (word × transcript) with total count.
+  emit_per_occurrence: true
+
+paths:
+  transcripts_dir: "data/transcripts"
+  tracked_words_file: "data/tracked_words/tracked_words.csv"
+  output_dir: "data/output"
+
+# ──────────────────────────────────────────────
+# Phase 3 ranker weights (unused until Phase 3)
+# ──────────────────────────────────────────────
+ranker:
+  topic_boost_weight: 0.10
+  event_boost_weight: 0.08
+  prompt_boost_weight: 0.05
+  substitute_penalty_weight: 0.12
+  specificity_penalty_weight: 0.06
+  uncertainty_buffer: 0.05
